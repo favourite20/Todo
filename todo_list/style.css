@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Oswald:wght@200..700&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+
+
+body{
+    font-weight: bold;
+    font-family: 'Arimo';
+    place-content: center;
+    place-items: center;
+    padding-top: 1rem;
+    margin: 0;
+    color: white;
+    background: rgb(0, 38, 15);
+
+}
+
+h1.todo-title{
+    font-size: 4rem;
+    font-style: italic;
+    -webkit-text-stroke: 3px black;
+    text-shadow: 2px 15px 2px black;
+}
+
+h1.default{
+    opacity: 20%;
+    text-wrap: nowrap;
+    margin-left: 20rem;
+    font-size: 3rem;
+   
+}
+
+.todo-container{
+    border-top-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    padding: 2rem;
+    /* height: 25rem; */
+    width: 60rem;
+    border: 2px solid white;
+    background: linear-gradient(45deg, rgb(1, 85, 1), rgb(2, 70, 2), black);
+}
+
+.todo-inputs{
+    display: flex;
+    margin-bottom: 3rem;
+}
+
+.todo-inputs input{
+    font-weight: bold;
+    font-family: 'Arimo';
+    border-radius: 2px;
+    width: 20rem;
+    height: 3rem;
+    margin-right: 15px;
+    border: none;
+}
+
+.todo-inputs input[type='button']{
+    cursor: pointer;
+    border: 1px solid white;
+    background: black;
+    color: white;
+
+    
+}
+
+
+.todo-body{
+    display: grid;
+    padding-right: 2rem;
+    justify-content: center;
+    grid-template-columns: repeat(3, 20rem);
+    text-align: center;
+    font-size: 19px;
+}
+
+.todo-body div{
+
+    margin-bottom: 20px;
+   
+
+}
+
+
+
+
+.todo-body button{
+    margin-bottom: 2rem;
+    height: 3rem;
+    cursor: pointer;
+    border: 1px solid white;
+    background: black;
+    color: white;
+    font-weight: bold;
+    font-family: 'Arimo';
+    border-radius: 2px;
+    width: 20rem;
+}
